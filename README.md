@@ -45,11 +45,11 @@
 
 <!-- YOUTUBE:LATEST -->
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=PX5pezQ_0Js">
+  <a href="https://www.youtube.com/watch?v=Qxp-wIyUSKY">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/youtube-latest-dark.svg?v=PX5pezQ_0Js"/>
-      <source media="(prefers-color-scheme: light)" srcset="assets/youtube-latest-light.svg?v=PX5pezQ_0Js"/>
-      <img src="assets/youtube-latest-light.svg?v=PX5pezQ_0Js" width="100%" alt="Latest YouTube upload"/>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/youtube-latest-dark.svg?v=Qxp-wIyUSKY"/>
+      <source media="(prefers-color-scheme: light)" srcset="assets/youtube-latest-light.svg?v=Qxp-wIyUSKY"/>
+      <img src="assets/youtube-latest-light.svg?v=Qxp-wIyUSKY" width="100%" alt="Latest YouTube upload"/>
     </picture>
   </a>
 </p>
